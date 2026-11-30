@@ -20,7 +20,7 @@ export const profile: Profile = {
 
 // TODO: 실제 내 주소로 바꿔 주세요.
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
+  { id: "github", title: "깃허브", url: "https://github.com/ewoosung75" },
   { id: "blog", title: "블로그", url: "https://velog.io" },
   { id: "instagram", title: "Instagram", url: "https://www.instagram.com" },
   { id: "youtube", title: "YouTube", url: "https://www.youtube.com" },
